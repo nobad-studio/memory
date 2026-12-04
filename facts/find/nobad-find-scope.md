@@ -8,7 +8,7 @@ date: 2026-12-04
 NOBAD Find is a private Windows desktop app in `nobad-studio/find`, released on the website. Releases through 0.8.5
 remain in `nobad-studio/Nobad-VPN`; 0.9.0 onward are in its own repository. Latest: 1.2.0, published 2026-12-04.
 It searches local files offline; optional browser search covers history, bookmarks, downloads and (if enabled) saved
-login site/user names, never passwords or page contents. 1.2.0 adds measured PC-fit model suggestions, Quiet /
+login site names (user names where supported; Firefox: site only), never passwords or page contents. 1.2.0 adds measured PC-fit model suggestions, Quiet /
 Balanced / Fast performance goals, more responsive indexing/search UI, and an About version sourced from the running
 engine. Out of scope: activity timeline/usage history. See `docs/ai/ideas/nobad-find.md`.
 
