@@ -1,13 +1,16 @@
 ---
 name: nobad-find-scope
-description: NOBAD Find: private offline file search, released (latest 0.8.5, 2026-11-20), own repo nobad-studio/find, on the website; activity timeline out of scope
+description: NOBAD Find: private Windows file search in nobad-studio/find; latest 1.2.0 (2026-12-04); browser search is optional; activity timeline out of scope
 type: decision
-date: 2026-11-17
+date: 2026-12-04
 ---
 
-NOBAD Find (`apps/find/` in Nobad-VPN): private offline search over your own files on Windows, pywebview + HTML UI.
-First release 0.6.0 on 2026-11-17, 0.6.1 and 0.6.2 on 2026-11-18 (0.6.2: "having X" queries, Enter keeps the window); 0.7.0 on 2026-11-18 (resource governor with per-app memory, job objects + watchdog, closing stops indexing unless keep_background, Indexing transparency page, quick find bar Ctrl+Alt+Space, splash, Settings pages); 0.8.0 = multilingual model tiers by hardware, with consent (spec docs/superpowers/specs/2026-11-18-find-governor-transparency-models-design.md); product page /products/find/ on the website. Out of scope: activity
-timeline/usage history. Runs as the normal user. Design: `docs/ai/ideas/nobad-find.md`.
+NOBAD Find is a private Windows desktop app in `nobad-studio/find`, released on the website. Releases through 0.8.5
+remain in `nobad-studio/Nobad-VPN`; 0.9.0 onward are in its own repository. Latest: 1.2.0, published 2026-12-04.
+It searches local files offline; optional browser search covers history, bookmarks, downloads and (if enabled) saved
+login site/user names, never passwords or page contents. 1.2.0 adds measured PC-fit model suggestions, Quiet /
+Balanced / Fast performance goals, more responsive indexing/search UI, and an About version sourced from the running
+engine. Out of scope: activity timeline/usage history. See `docs/ai/ideas/nobad-find.md`.
 
 **Why:** the maintainer asked to release it and list it everywhere.
 **How to apply:** treat it like NOBAD VPN for releases (see find-releases-from-ci) and site listings.
