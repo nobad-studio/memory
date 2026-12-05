@@ -29,6 +29,7 @@ facts that matter for your task. Format: `[type date] description (file)`.
 - [decision 2026-12-04] NOBAD Find: private Windows file search in nobad-studio/find; latest 1.2.0 (2026-12-04); browser search is optional; activity timeline out of scope (facts/find/nobad-find-scope.md)
 - [decision 2026-11-18] NOBAD Find plan: RAM/CPU/GPU first, then a named-pipe engine service and a Flutter UI, then features; resume from ROADMAP.md in nobad-studio/find (facts/find/find-roadmap-resources-then-flutter.md)
 - [decision 2026-11-17] NOBAD Find photo meaning uses SigLIP base (Apache-2.0, ~211 MB optional download), not OpenAI CLIP (facts/find/find-photo-model-siglip.md)
+- [open 2026-12-05] NOBAD Find: preserve search quality and measure Windows background cost before tuning the governor (facts/find/find-search-windows-validation.md)
 - [open 2026-11-17] Maintainer asked for an optional admin 'turbo' index for NOBAD Find; not built, app never runs elevated (facts/find/find-admin-indexing-requested.md)
 
 ## file-bridge

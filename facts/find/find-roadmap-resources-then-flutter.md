@@ -7,7 +7,7 @@ date: 2026-11-18
 
 The maintainer's main aim for NOBAD Find is to optimize RAM, CPU and GPU first, then add in-app features, and
 that it must not "bug out". The full plan, architecture, feature inventory and a status table live in
-`ROADMAP.md in nobad-studio/find` in nobad-studio/Nobad-VPN.
+`ROADMAP.md` in `nobad-studio/find`.
 
 Order: measure (tools/measure.py, docs/measurements.md) → engine diet (ONNX arenas, worker imports, EcoQoS,
 job memory limit) → engine as a service over a private named pipe (rpc.py, contract tests) → Flutter UI
