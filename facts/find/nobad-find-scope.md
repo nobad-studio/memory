@@ -1,12 +1,12 @@
 ---
 name: nobad-find-scope
-description: NOBAD Find: private Windows file search in nobad-studio/find; latest 1.3.0 (2026-12-06); browser search is optional; activity timeline out of scope
+description: NOBAD Find: private Windows file search in nobad-studio/find; latest 1.3.1 (2026-12-06); browser search is optional; activity timeline out of scope
 type: decision
 date: 2026-12-06
 ---
 
 NOBAD Find is a private Windows desktop app in `nobad-studio/find`, released on the website. Releases through 0.8.5
-remain in `nobad-studio/Nobad-VPN`; 0.9.0 onward are in its own repository. Latest: 1.3.0, published 2026-12-06.
+remain in `nobad-studio/Nobad-VPN`; 0.9.0 onward are in its own repository. Latest: 1.3.1, published 2026-12-06.
 It searches local files offline; optional browser search covers history, bookmarks, downloads and (if enabled) saved
 login site names (user names where supported; Firefox: site only), never passwords or page contents. 1.2.0 adds measured PC-fit model suggestions, Quiet /
 Balanced / Fast performance goals, more responsive indexing/search UI, and an About version sourced from the running
