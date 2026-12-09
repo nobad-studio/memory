@@ -1,12 +1,12 @@
 ---
 name: find-releases-from-ci
-description: NOBAD Find releases are CI-built and attested in nobad-studio/find; latest is 1.3.1 (2026-12-06); 0.8.5 and older stay in Nobad-VPN
+description: NOBAD Find releases are CI-built and attested in nobad-studio/find; latest is 1.3.5 (2026-12-09); 0.8.5 and older stay in Nobad-VPN
 type: decision
-date: 2026-12-06
+date: 2026-12-09
 ---
 
 Tag `find-vX.Y.Z` on `main` of nobad-studio/find -> `.github/workflows/find-release.yml` builds on a clean runner,
-attests the installer and publishes the GitHub Release with `--latest`. Latest: 1.3.1, published 2026-12-06.
+attests the installer and publishes the GitHub Release with `--latest`. Latest: 1.3.5, published 2026-12-09.
 Playbook: `docs/ai/playbooks/release-find.md` there. Releases 0.6.0 to 0.8.5 stay in nobad-studio/Nobad-VPN;
 check them with `-R nobad-studio/Nobad-VPN`. The website's `releases/find/releases.json` is updated after release
 by `scripts/publish_find_release.py`, which checks the published SHA-256 against GitHub's asset digest.
