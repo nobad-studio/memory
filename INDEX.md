@@ -25,8 +25,8 @@ facts that matter for your task. Format: `[type date] description (file)`.
 - [release 2026-11-16] What each NOBAD VPN release shipped (newest first) (facts/vpn/vpn-release-history.md)
 
 ## find
-- [decision 2026-12-04] NOBAD Find releases are CI-built and attested in nobad-studio/find; latest is 1.2.0 (2026-12-04); 0.8.5 and older stay in Nobad-VPN (facts/find/find-releases-from-ci.md)
-- [decision 2026-12-04] NOBAD Find: private Windows file search in nobad-studio/find; latest 1.2.0 (2026-12-04); browser search is optional; activity timeline out of scope (facts/find/nobad-find-scope.md)
+- [decision 2026-12-09] NOBAD Find releases are CI-built and attested in nobad-studio/find; latest is 1.3.5 (2026-12-09); 0.8.5 and older stay in Nobad-VPN (facts/find/find-releases-from-ci.md)
+- [decision 2026-12-09] NOBAD Find: private Windows file search in nobad-studio/find; latest 1.3.5 (2026-12-09); browser search is optional; activity timeline out of scope (facts/find/nobad-find-scope.md)
 - [decision 2026-11-18] NOBAD Find plan: RAM/CPU/GPU first, then a named-pipe engine service and a Flutter UI, then features; resume from ROADMAP.md in nobad-studio/find (facts/find/find-roadmap-resources-then-flutter.md)
 - [decision 2026-11-17] NOBAD Find photo meaning uses SigLIP base (Apache-2.0, ~211 MB optional download), not OpenAI CLIP (facts/find/find-photo-model-siglip.md)
 - [open 2026-11-17] Maintainer asked for an optional admin 'turbo' index for NOBAD Find; not built, app never runs elevated (facts/find/find-admin-indexing-requested.md)
